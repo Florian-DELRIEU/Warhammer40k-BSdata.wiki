@@ -12,7 +12,9 @@ Ordres | Mouvement | Virage | Armement | Ordnance | Autre
 
 * ### Deplacer le vaisseau
 * Les déplacements sont organiser en "`Speed Level`" correspondant à des tranches de vitesse de `5 cm / tour` chaque vaisseau peut gratuitement rester dans son `Speed Level`.
-* _Battleship_ must 
+* _Battleship_ doivent tourner à la fin de leur `phase de mouvement`
+* _Cruiser_ doivent tourner une fois au pendant la `phase de mouvement`
+* _Escort_ peuvent tourner plusieurs fois pendant la `phase de mouvement`
 
 **Accélération** | Sans ordre | "_All ahead full_"
 -- | -- | --
