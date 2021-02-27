@@ -7,6 +7,16 @@
   * _Lock on_
   * _Reload Ordnance_
   * _Brace for the Impact_
+
+Ordres | Mouvement | Virage | Armement | Ordnance
+ -- | -- | -- | -- | --
+ _All ahead full_ | -- | -- | -- | --
+ __ | -- | -- | -- | --
+ __ | -- | -- | -- | --
+ __ | -- | -- | -- | --
+ __ | -- | -- | -- | --
+ __ | -- | -- | -- | --
+
 * ### Deplacer le vaisseau
 Les déplacements sont organiser en "`Speed Level`" correspondant à des tranches de vitesse de `5 cm / tour` chaque vaisseau peut gratuitement rester dans son `Speed Level`.
 
