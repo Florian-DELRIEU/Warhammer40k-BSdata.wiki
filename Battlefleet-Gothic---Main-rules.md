@@ -52,6 +52,7 @@ Escort | -1 | -4
 * Damage on ships
   * Roll `1D6` (_Critical hit si `6+`_)
   * si `critical hit` roll `2D6` et voir _dessous_
+![](https://am4pap001files.storage.live.com/y4mHs1cxenv4GPLsMxZxyIzAMPwoa971M_E-QDD814S7qY73VutgsRP4LKPX9yv6IsFQv-9YGVuRbQ51w4YIxH7TmlbCbQSYiTokulXkNxJdPGvQoKkuX0j4JLFKFYWW5WhNMY-KfBSx9mq2n-OKYyrxsudUCXzJDj0KaWqhUhH1BfmduwDEMjQhqDOzt1VmKaq?width=986&height=932&cropmode=none)
   * `Escort` subissant un `critical hit` est détruit
   * ajoute 1 `blast marker` par `hit`
 * Blast markers 
@@ -60,3 +61,4 @@ Escort | -1 | -4
 (`Ordnance` est detruit)
 * Navire détruits 
   * roll catastrophic table
+![](https://am4pap001files.storage.live.com/y4mRKG0JXS7WQyk0-5hrsE0OotBQY4lIyuaxs1KjGNL5TqUaXFKiDk562oZGqpXYT-RUF4oSHCubShMiZqnUPMqm5Jja6giUDJr21F1pv-ny_ekabLPb7wQKUmkKumZGKDt9FbPl9LnXsrh7qE2VQsy7NM8-hyEpYn7fjv9Zl8rvGDll8etpkTrYvIarwEofJJH?width=1000&height=688&cropmode=none)
