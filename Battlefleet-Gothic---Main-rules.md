@@ -30,4 +30,5 @@ Escort | -1 | -4
 * ### Lance Weapons
   * 1 `Damage` par `force` si 4+ (peut être _split_
 * ### Battery Weapons
+![Gunnery Table](https://am4pap001files.storage.live.com/y4mOPrtMLt7ZeLVh9-e2qF0JH9bNYBwTPjiykGiPS6ErdS-jNLWCzDoNEytf6SSXiABVywdRX4-PiLzmYkcEVV-VkMQFSoFie6ls1_dhiDcuA1_cu4ci5Igiv755aKeL8Rv7YY1uTdMEL-_dJol4ztAZbkR0ThRjafEgUdqgfWvDWfiT56_37qnH8-9aVplia2S?width=676&height=417&cropmode=none)
 * ### Ordonance
