@@ -36,4 +36,15 @@ Escort | -1 | -4
   * *+ de 30cm :* shift right 👉 
   * *Traverse `Blast marker` :* shift right 👉 
 
-* ### Ordonance
+* ### Nova 
+  Deviation
+  * **- de 45 cm :** de `1D6`
+  * **entre 45 et 60 cm :** déviation de `2D6`
+  * **+ de 60 cm :** déviation de `3D6`
+
+  Dégâts
+  * `1` hit si gabarit touche la base
+  * `1D6` hit si centre touche la base
+
+* ### Dégâts 
+  * Roll `1D6` (_Critical hit si `6+`_)
