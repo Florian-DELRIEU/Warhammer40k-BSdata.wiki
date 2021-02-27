@@ -56,4 +56,6 @@ Escort | -1 | -4
 * Blast markers 
   * `-1 sl` si bouge à travers un `blast marker`
   * et hit si `6+` et pas de boucliers k
-(`Ordnance` est detruit) 
+(`Ordnance` est detruit)
+* Navire détruits 
+  * roll catastrophic table
