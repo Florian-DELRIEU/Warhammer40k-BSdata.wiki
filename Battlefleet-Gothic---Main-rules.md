@@ -28,5 +28,6 @@ Escort | -1 | -4
 
 ## Phase de Tir
 * ### Lance Weapons
+  * 1 `Damage` par `force` si 4+ (peut être _split_
 * ### Battery Weapons
 * ### Ordonance
