@@ -7,11 +7,12 @@ Ordres | Mouvement | Virage | Armement | Ordnance | Autre
  _Burn retro_ | _see below_ | 1x | 1/2 | Full |
  _Come to new heading_ | No speed change | 2x | 1/2 | Full |
  _Lock on_ | Move Normally | No | Full | Full | `Re-Roll` pour toucher
- _Reload Ordnance_ | Move Normally | 1x | Full | Full |
- _Brace for the Impact_ | Move Normally | 1x | 1/2 | 1/2 |
+ _Reload Ordnance_ | Move Normally | 1x | Full | Full | Recharge `Ordnance` prochain tour
+ _Brace for the Impact_ | Move Normally | 1x | 1/2 | 1/2 | `4+ svg` et pas d'ordre au prochain tour
 
 * ### Deplacer le vaisseau
-Les déplacements sont organiser en "`Speed Level`" correspondant à des tranches de vitesse de `5 cm / tour` chaque vaisseau peut gratuitement rester dans son `Speed Level`.
+* Les déplacements sont organiser en "`Speed Level`" correspondant à des tranches de vitesse de `5 cm / tour` chaque vaisseau peut gratuitement rester dans son `Speed Level`.
+* _Battleship_ must 
 
 **Accélération** | Sans ordre | "_All ahead full_"
 -- | -- | --
