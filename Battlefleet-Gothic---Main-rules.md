@@ -50,3 +50,5 @@ Escort | -1 | -4
 
 * ### Dégâts 
   * Roll `1D6` (_Critical hit si `6+`_)
+  * si `critical hit` roll `2D6` et voir _dessous_
+
