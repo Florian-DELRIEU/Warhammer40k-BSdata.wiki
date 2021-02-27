@@ -49,6 +49,9 @@ Escort | -1 | -4
   * `1D6` hit si centre touche la base
 
 * ### Dégâts 
+* Damage on ships
   * Roll `1D6` (_Critical hit si `6+`_)
   * si `critical hit` roll `2D6` et voir _dessous_
-
+  * `Escort` subissant un `critical hit` est détruit
+* Blast markers 
+  * 
