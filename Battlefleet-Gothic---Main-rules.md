@@ -53,6 +53,7 @@ Escort | -1 | -4
   * Roll `1D6` (_Critical hit si `6+`_)
   * si `critical hit` roll `2D6` et voir _dessous_
   * `Escort` subissant un `critical hit` est détruit
+  * ajoute 1 `blast marker` par `hit`
 * Blast markers 
   * `-1 sl` si bouge à travers un `blast marker`
   * et hit si `6+` et pas de boucliers k
