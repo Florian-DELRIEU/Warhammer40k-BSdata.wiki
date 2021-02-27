@@ -62,3 +62,10 @@ Escort | -1 | -4
 * Navire détruits 
   * roll catastrophic table
 ![](https://am4pap001files.storage.live.com/y4mRKG0JXS7WQyk0-5hrsE0OotBQY4lIyuaxs1KjGNL5TqUaXFKiDk562oZGqpXYT-RUF4oSHCubShMiZqnUPMqm5Jja6giUDJr21F1pv-ny_ekabLPb7wQKUmkKumZGKDt9FbPl9LnXsrh7qE2VQsy7NM8-hyEpYn7fjv9Zl8rvGDll8etpkTrYvIarwEofJJH?width=1000&height=688&cropmode=none)
+
+* ### Ordnance
+* Général
+  * Supprimer sur un 6+ (`D6`) si traverse `Blast marker`
+  * Reduit `force` de l'ordonnace sur 6 avec armes principales
+* Torpedoes
+  * Hit sur 6+ sur vaisseau (`1D6` par `strengh`)
