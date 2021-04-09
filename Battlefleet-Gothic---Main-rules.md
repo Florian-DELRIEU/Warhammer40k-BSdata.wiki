@@ -69,3 +69,10 @@ Escort | -1 | -4
   * Reduit `force` de l'ordonnace sur 6 avec armes principales
 * Torpedoes
   * Hit sur 6+ sur vaisseau (`1D6` par `strengh`)
+  * Deux `Ordnance` peuvent se détruire si ils se rencontrent
+* Boarding Torpedoes 
+  * Peuvent tourner de 45° au début de la `Ordnance phase`
+  * Si touche un vaisseaux ennemis, alors fait un `hit and run` contre celui ci (_Voir plus tard_)
+* Attack crafts
+  * Chaque vaisseaux peuvent lancer autant que `Attack Craft` qu'ils on de `Launch bays`
+
