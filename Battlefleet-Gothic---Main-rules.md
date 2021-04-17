@@ -4,7 +4,7 @@
 Ordres | Mouvement | Virage | Armement | Ordnance | Autre
  -- | -- | -- | -- | -- | --
  _All ahead full_ | _see below_ | No | 1/2 | Full |
- _Burn retro_ | _see below_ | 1x | 1/2 | Full |
+ _Burn retro_ | _see below_ | 1x | 1/2 | Full | `Battleship` ne peut faire cet ordre
  _Come to new heading_ | No speed change | 2x | 1/2 | Full |
  _Lock on_ | Move Normally | No | Full | Full | `Re-Roll` pour toucher
  _Reload Ordnance_ | Move Normally | 1x | Full | Full | Recharge `Ordnance` prochain tour
