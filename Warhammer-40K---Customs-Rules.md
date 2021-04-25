@@ -1,10 +1,10 @@
 Ces règles se superposent au livre de règles V7
 
-### Déroulement du tour
+# Déroulement du tour
 
 - Mode de jeu Phase par phase en alternance
 
-### Phase de Tir 
+# Phase de Tir 
 
 ## Séparation des tirs
 - Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une seulle autre cible mais doit faire un test de Cd pour pouvoir tirer. Si le test est raté, alors elle ne tirer sur aucune cible
@@ -26,7 +26,7 @@ Ces règles se superposent au livre de règles V7
 
 Svg de couvert| -  | 6+  | 5+  | 4+  | 3+ 
 --| -- | -- | -- | -- | -- 
-Modificateur| -0 | -0 | +1 | +2 | +3 
+Modificateur| -0 | +1 | +2 | +3 | +4 
 
 ## PA et Svg armure
 
@@ -34,7 +34,7 @@ PA| -  | 6  | 5  | 4  | 3  | 2  | 1
 --| -- | -- | -- | -- | -- | -- | --
 Modificateur| -0 | -0 | -1 | -2 | -3 | -4 | -4
 
-### Charge
+# Charge
 
 - Une unité peut charger dans la phase d'assaut qui suit son arrivé sur le terrain depuis les réserves.
 
