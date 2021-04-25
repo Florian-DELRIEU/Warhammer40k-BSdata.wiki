@@ -7,14 +7,14 @@ Ces règles se superposent au livre de règles V7
 ### Phase de Tir 
 
 ## Séparation des tirs
-- Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une autre cible mais doit faire un test de Cd avec -1 de Cd pour chaques cibles différentes.
+- Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une seulle autre cible mais doit faire un test de Cd pour pouvoir tirer. Si le test est raté, alors elle ne tirer sur aucune cible
 
-- Pour une **même figurine**, une même figurine pouvant tirer avec plusieurs armes peut choisir des cibles supplémentaires sur lesquelles elle pourra utiliser les armes n'ayant pas déjà tiré avec un malus de -1 CT pour chaques cible différentes de la principale. Deux armes coaxiales ne peuvent choisir des cibes différentes.
+- Pour une **même figurine**, une même figurine pouvant tirer avec plusieurs armes peut choisir une unique cible supplémentaire sur laquelle elle pourra utiliser les armes n'ayant pas déjà tiré avec un malus de -1 CT. Deux armes coaxiales ne peuvent choisir des cibles différentes.
 
 - Cette règle ne permets pas de tirer avec plus d'armes autorisés que normalement.
 
 ## Dissimulation et Couvert
-- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. C'est un malus qui s'applique sur le jet de touche 
+- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. Elle prend la forme d'un malus qui s'applique sur le jet de touche du tireur
 
 - Une figurines bénéficie de -1 `dissimulation` pour chaque tranche COMPLETE de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
 
@@ -24,11 +24,15 @@ Ces règles se superposent au livre de règles V7
 
 - Aucune sauvegardes de Dissimulation ne doit dépasser -3
 
+Svg de couvert| -  | 6+  | 5+  | 4+  | 3+ 
+--| -- | -- | -- | -- | -- 
+Modificateur| -0 | -0 | +1 | +2 | +3 
+
 ## PA et Svg armure
 
-PA           | -  | 6  | 5  | 4  | 3  | 2  | 1
---           | -- | -- | -- | -- | -- | -- | --
-Modificateur | -0 | -0 | -1 | -2 | -3 | -4 | 4-
+PA| -  | 6  | 5  | 4  | 3  | 2  | 1
+--| -- | -- | -- | -- | -- | -- | --
+Modificateur| -0 | -0 | -1 | -2 | -3 | -4 | -4
 
 ### Charge
 
