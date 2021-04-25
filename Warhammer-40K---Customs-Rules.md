@@ -10,22 +10,22 @@ Ces règles se superposent au livre de règles V7. Les règles sont respectés p
 # Phase de Tir 
 
 ## Séparation des tirs
-- Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une seulle autre cible mais doit faire un test de Cd pour pouvoir tirer. Si le test est raté, alors elle ne tirer sur aucune cible
+- Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une seulle autre cible mais doit faire un test de `Cd` pour pouvoir tirer. Si le test est raté, alors elle ne tirer sur aucune cible
 
-- Pour une **même figurine**, une même figurine pouvant tirer avec plusieurs armes peut choisir une unique cible supplémentaire sur laquelle elle pourra utiliser les armes n'ayant pas déjà tiré avec un malus de -1 CT. Deux armes coaxiales ne peuvent choisir des cibles différentes.
+- Une **même figurine** pouvant tirer avec plusieurs armes peut choisir une unique cible supplémentaire sur laquelle elle pourra utiliser les armes n'ayant pas déjà tiré avec un malus de `-1 CT`. Deux armes coaxiales ne peuvent choisir des cibles différentes.
 
 - Cette règle ne permets pas de tirer avec plus d'armes autorisés que normalement.
 
 ## Dissimulation et Couvert
-- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. Elle prend la forme d'un malus qui s'applique sur le jet de touche du tireur
+- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. Elle prend la forme d'un malus qui s'applique sur le `jet de touche` du tireur
 
-- Une figurines bénéficie de -1 `dissimulation` pour chaque tranche COMPLETE de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
+- Une figurines bénéficie de -1 `dissimulation` pour chaque tranche **COMPLETE** de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
 
 - Règle zigzag : -1 de Svg de `dissimulation`
 
-- Si une ligne de vue traverse une fumigène, la cible gagne -1 à sa sauvegarde de dissimulation
+- Si une ligne de vue traverse une **fumigène**, la cible gagne -1 à sa sauvegarde de `dissimulation`
 
-- Aucune sauvegardes de Dissimulation ne doit dépasser -3
+- Aucune sauvegardes de `dissimulation` ne doit dépasser -3
 
 Svg de couvert| -  | 6+  | 5+  | 4+  | 3+ 
 --| -- | -- | -- | -- | -- 
