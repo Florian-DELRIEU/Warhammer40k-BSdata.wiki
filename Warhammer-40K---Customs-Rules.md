@@ -1,0 +1,37 @@
+Ces règles se superposent au livre de règles V7
+
+### Déroulement du tour
+
+- Mode de jeu Phase par phase en alternance
+
+### Phase de Tir 
+
+## Séparation des tirs
+- Dans une **même unité**, une unité choisi une cible primaire. Elle peut choisir une autre cible mais doit faire un test de Cd avec -1 de Cd pour chaques cibles différentes.
+
+- Pour une **même figurine**, une même figurine pouvant tirer avec plusieurs armes peut choisir des cibles supplémentaires sur lesquelles elle pourra utiliser les armes n'ayant pas déjà tiré avec un malus de -1 CT pour chaques cible différentes de la principale. Deux armes coaxiales ne peuvent choisir des cibes différentes.
+
+- Cette règle ne permets pas de tirer avec plus d'armes autorisés que normalement.
+
+## Dissimulation et Couvert
+- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. C'est un malus qui s'applique sur le jet de touche 
+
+- Une figurines bénéficie de -1 `dissimulation` pour chaque tranche COMPLETE de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
+
+- Règle zigzag : -1 de Svg de `dissimulation`
+
+- Si une ligne de vue traverse une fumigène, la cible gagne -1 à sa sauvegarde de dissimulation
+
+- Aucune sauvegardes de Dissimulation ne doit dépasser -3
+
+## PA et Svg armure
+
+PA           | -  | 6  | 5  | 4  | 3  | 2  | 1
+--           | -- | -- | -- | -- | -- | -- | --
+Modificateur | -0 | -0 | -1 | -2 | -3 | -4 | 4-
+
+### Charge
+
+- Une unité peut charger dans la phase d'assaut qui suit son arrivé sur le terrain depuis les réserves.
+
+- Une unité qui débarque d'un transport peuvent charger durant la phase d'assaut qui suit leurs débarquement. Si le transport à la règle "véhicule d'assaut" l'unité peut choisir de débarquer dans la phase d'Assaut.
