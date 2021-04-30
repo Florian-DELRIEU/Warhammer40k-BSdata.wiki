@@ -16,11 +16,8 @@ Ces règles se superposent au livre de règles V7. Les règles sont respectés p
 
 - Cette règle ne permets pas de tirer avec plus d'armes autorisés que normalement.
 
-## Armes jumelés 
-Une arme jumelés compte comme tirant deux fois sur la même cible
-
 ## Dissimulation et Couvert
-- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...). Elle prend la forme d'un malus qui s'applique sur le `jet de touche` du tireur
+- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. Elle prend la forme d'un malus qui s'applique sur le `jet de touche` du tireur
 
 - Une figurines bénéficie de -1 `dissimulation` pour chaque tranche **COMPLETE** de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
 
@@ -45,7 +42,3 @@ Modificateur| -0 | -0 | -1 | -2 | -3 | -4 | -4
 - Une unité peut charger dans la phase d'assaut qui suit son arrivé sur le terrain depuis les réserves.
 
 - Une unité qui débarque d'un transport peuvent charger durant la phase d'assaut qui suit leurs débarquement. Si le transport à la règle "véhicule d'assaut" l'unité peut choisir de débarquer dans la phase d'Assaut.
-
-# Sous phase de combat
-- Une unité perdant un corps à corps subit un malus de -1 de moral
-- Si une unité se fait rattraper en percée elle peut tenter de revenir une dernière fois en faisant un _acte héroïque_ (double 1) pour son test de moral 
