@@ -42,3 +42,7 @@ Modificateur| -0 | -0 | -1 | -2 | -3 | -4 | -4
 - Une unité peut charger dans la phase d'assaut qui suit son arrivé sur le terrain depuis les réserves.
 
 - Une unité qui débarque d'un transport peuvent charger durant la phase d'assaut qui suit leurs débarquement. Si le transport à la règle "véhicule d'assaut" l'unité peut choisir de débarquer dans la phase d'Assaut.
+
+# Sous phase de combat
+- Une unité perdant un corps à corps subit un malus de -1 de moral
+- Si une unité se fait rattraper en percée elle peut tenter de revenir une dernière fois en faisant un _acte héroïque_ (double 1) pour son test de moral 
