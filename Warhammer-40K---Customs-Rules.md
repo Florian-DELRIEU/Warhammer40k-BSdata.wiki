@@ -16,8 +16,11 @@ Ces règles se superposent au livre de règles V7. Les règles sont respectés p
 
 - Cette règle ne permets pas de tirer avec plus d'armes autorisés que normalement.
 
+## Armes jumelés 
+Une arme jumelés compte comme tirant deux fois sur la même cible
+
 ## Dissimulation et Couvert
-- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...) à l'exception de `Se jeter à terre`. Elle prend la forme d'un malus qui s'applique sur le `jet de touche` du tireur
+- La dissimulation est le "bonus" de couvert qu'une unité aurait eu même si il n'y avait pas eu de décors (`Discrétion`, `Combat nocturne`, etc...). Elle prend la forme d'un malus qui s'applique sur le `jet de touche` du tireur
 
 - Une figurines bénéficie de -1 `dissimulation` pour chaque tranche **COMPLETE** de 6ps à partir de 12ps parcouru dans le même tour (pour un bonus maximun de -3)
 
