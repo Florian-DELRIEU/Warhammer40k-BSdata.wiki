@@ -1,7 +1,8 @@
 Ces règles se superposent au livre de règles V7. Les règles sont respectés par d'importance selon l'ordre suivant:
 1. Les règles décrites dans les **rosters de Battlescribe** prévalue sur **tout**
 2. Les règles présente dans ce **Wiki**
-3. Les règles présentes dans les CODEX et le Livre de règles
+3. Les règles présentes sur le site **wahapedia** (_https://sites.google.com/site/wh40000rules/_)
+4. Les règles présentes dans les CODEX et le Livre de règles
 
 # Déroulement du tour
 
