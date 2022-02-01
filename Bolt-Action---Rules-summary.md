@@ -1,0 +1,39 @@
+# Généralités 
+## Formation
+- Pour rester en cohésion les troupes ne doivent pas être séparer de plus d'1" des autres membres de leurs escouades
+- Chaques escouades doit être séparer de plus d'1" les unes des autres (_sauf en assaut_)
+
+# Le tour
+## Ordres
+- Le joueur doit assigné un ordre à chaque escouades. Un marqueur doit être placé à côté piur connaître quel unité fais quoi
+### Phase d'ordre
+- Le joueur choisit une unité et placé l'ordre qu'il a choisit pour cette unité à côté. Une unité ne peut avoir qu'un seul ordre par tour parmis les ordres suivant.
+  1. Fire
+  2. Advance
+  3. Run
+  4. Ambush
+  5. Rally
+  6. Down
+- Si besoin, l'unité doit faire un test pour savoir si elle obéit à l'ordre donné.
+- L'unité execute l'ordre et le joueur peut passer à l'unité suivante.
+- Retirer tout les marqueurs d'ordres sauf pour les ordres _Ambush_ et _Down_ vu plus tard
+
+# Les ordres
+`Mettre le tableau des ordres en p.77`
+
+# _Pinned_
+Normalement les unités obéissent aux ordres mais si ils sont sous le feu ils peuvent ne pas obéir. Leur états est indiqués par des _pin markers_ a cotes de leurs unités
+## Pin markers
+Chaque fois qu'une unité est touché par une arme, elle gagne 1 _pin markers_ quelque soit le nombre de touche que cette arme a faite (ou plusieurs selon l'arme) et ceux même si l'unité est la cible d'un _tir allié_
+## Effet du _Pinning_
+Les _Pin markers_ réduisent le moral de l'unité de 1 par marquers
+Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite 
+# Test d'ordres
+- Si une unité a au moins 1 _pin markers_ elle doit réussir un test de moral (comme Warhammer 40k) pour exécuter l'ordre.
+- Si une unité réussit un test de moral elle défausse immédiatement un _pin markers_ et execute L'ordre donné 
+- Si une unité rate un test elle execute l'ordre _down_ sans défausser de _pin markers_. Si elle fait un double 6 pendant le test, non seulement elle n'obéit pas mais elle doit en plus exécuter une action dans le tableau ci dessous selon les conditions
+- Un double 1 est toujours une réussite
+- Si une escouade n'as pas subit de pertes depuis le début de la partie a 10 hommes ou plus, elle peut relancer les test de moral 
+- L'ordre _down_ est toujours réussi... 
+
+`Ajouter le tableau FUBAR en p.86`
