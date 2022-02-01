@@ -34,6 +34,7 @@ Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite
 - Si une unité rate un test elle execute l'ordre _down_ sans défausser de _pin markers_. Si elle fait un double 6 pendant le test, non seulement elle n'obéit pas mais elle doit en plus exécuter une action dans le tableau ci dessous selon les conditions
 - Un double 1 est toujours une réussite
 - Si une escouade n'as pas subit de pertes depuis le début de la partie a 10 hommes ou plus, elle peut relancer les test de moral 
-- L'ordre _down_ est toujours réussi... 
+- L'ordre _down_ est toujours réussi aucun test n'est requis et l'unité ne perd pas de _pin markers_
+- L'ordre _rally_ n'est pas soumis à modificateurs. Retire 1D6+1 _pin markers_ si réussi 
 
 `Ajouter le tableau FUBAR en p.86`
