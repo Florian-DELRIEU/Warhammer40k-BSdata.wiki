@@ -13,6 +13,7 @@
 - Retirer tout les marqueurs d'ordres sauf pour les ordres _Ambush_ et _Down_ vu plus tard
 
 # Les ordres
+## Tableau d'ordre
 | Dice | Ordres  | Somaire                                                           | Test d'ordre        |
 |------|---------|-------------------------------------------------------------------|---------------------|
 | 1    | Fire    | Tir a pleine puissance                                            | OUI                 |
@@ -21,6 +22,10 @@
 | 4    | Ambush  | Pas de mouvement ni de tir mais attends une occasion de tir       | OUI                 |
 | 5    | Rally   | Pas de mouvement ni de tir mais retire 1D6+1 _pin markers_        | OUI mais sans malus |
 | 6    | Down    | Pas de tir ni de mouvement. Gagne un bonus de -2 pour être touché | NON                 |
+## Ambush
+L'ordre _Ambush_ est maintenue jusqu'au début du tour suivant. L'unité peut tirer dès qu'un ennemie peut être une cible, dans ce cas il faut lancer un D6 sur un 4+ l'unité peut tirer, sinon elle ne fait rien
+## Down
+L'ordre _Down_ est maintenue jusqu'au début de prochain tour. A ce moment, l'unité perd D3 _pin markers_ lorsque l'ordre est retiré
 
 # _Pinned_
 Normalement les unités obéissent aux ordres mais si ils sont sous le feu ils peuvent ne pas obéir. Leur états est indiqués par des _pin markers_ a cotes de leurs unités
@@ -29,7 +34,7 @@ Chaque fois qu'une unité est touché par une arme, elle gagne 1 _pin markers_ q
 ## Effet du _Pinning_
 Les _Pin markers_ réduisent le moral de l'unité de 1 par marquers
 Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite 
-# Test d'ordres
+## Test d'ordres
 - Si une unité a au moins 1 _pin markers_ elle doit réussir un test de moral (comme Warhammer 40k) pour exécuter l'ordre.
 - Si une unité réussit un test de moral elle défausse immédiatement un _pin markers_ et execute L'ordre donné 
 - Si une unité rate un test elle execute l'ordre _down_ sans défausser de _pin markers_. Si elle fait un double 6 pendant le test, non seulement elle n'obéit pas mais elle doit en plus exécuter une action dans le tableau ci dessous selon les conditions
@@ -42,3 +47,24 @@ Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite
 |---------|---------------------------------------------------------------------------------------------------------------------------------------------------|
 | 1-2     | _Tir allié_. L'unité tir sur une autre unité allié à 12ps d'une unité ennemie. Si aucune unité n'est disponible alors elle exécute l'ordre _down_ |
 | 3-6     | _Panic_. L'unité fait un _run_ dans la direction opposé de l'unité ennemie la plus proche. Si pas d'unité ennemie visible elle fait un _down_     |
+
+## Morale
+| Quality        | Morale  | Examples                                                                       |
+|----------------|---------|--------------------------------------------------------------------------------|
+| Inexperienced  | 8       | Conscript, poor or little  training, no combat  experience.                    |
+| Regular        | 9       | Normal training and some  combat experience.                                   |
+| Veteran        | 10      | Special training (paras,  commandos, marines) and  extensive combat experience |
+
+Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au moral. Les servants d'armes ont -1 de moral uniquement si il leurs reste que 1 servant
+
+# Mouvement
+- La distance d'un mouvement est de 6" (12" dans le cas d'un _run_)
+- Une unité arrivant des réserves doit avoir l'ordre _advance_ ou _run_
+## Terrain
+| Terrain Category  | Infantry  | Artillery  | Wheeled  Vehicles  | Tracked  Vehicles  |
+|-------------------|-----------|------------|--------------------|--------------------|
+| Open ground       | OK        | OK         | OK                 | OK                 |
+| Rough ground      | No Run    | No*        | No                 | No Run             |
+| Obstacle          | No Run    | No         | No                 | OK*                |
+| Building          | OK        | No*        | No                 | No (!)             |
+| Road              | OK        | OK         | x2                 | x2                 |
