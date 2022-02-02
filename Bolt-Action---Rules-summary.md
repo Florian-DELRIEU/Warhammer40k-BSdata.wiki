@@ -68,3 +68,23 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 | Obstacle          | No Run    | No         | No                 | OK*                |
 | Building          | OK        | No*        | No                 | No (!)             |
 | Road              | OK        | OK         | x2                 | x2                 |
+
+`Écrire les détails`
+
+# Shooting
+## Phase de tir
+### 1. Declare target
+- Comme pour Warhammer 40k sauf que les armes _one shot_ (a voir plus tard) peuvent cibler des unités différentes
+- La ligne de vue entre le tireur et la cible doit passer à plus de 1ps de toute autre unité allié sauf si l'unité allié ne peut être endommagé par le tireur (Des armes légères qui tirent proche d'un tank par ex) 
+- Si la ligne de vue traverse une unité ennemie cela donne un bonus de couvert à la cible
+`Ajouter diagramme p.106`
+### 2. Target reacts
+- Si la cible n'as pas fait d'action elle peut choisir de faire un _down_ pour se mettre à couvert du feu du tireur 
+### 3. Measure range and open fire
+### 4. Roll to hit
+- Normalement une touche réussie sur un 3+
+`Ajouter tableau des modifs p.113`
+### 5. Roll to damage
+- 
+### 6. Target takes casualties
+### 7. Target checks morale
