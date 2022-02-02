@@ -8,18 +8,19 @@
 - Le joueur doit assigné un ordre à chaque escouades. Un marqueur doit être placé à côté piur connaître quel unité fais quoi
 ### Phase d'ordre
 - Le joueur choisit une unité et placé l'ordre qu'il a choisit pour cette unité à côté. Une unité ne peut avoir qu'un seul ordre par tour parmis les ordres suivant.
-  1. Fire
-  2. Advance
-  3. Run
-  4. Ambush
-  5. Rally
-  6. Down
 - Si besoin, l'unité doit faire un test pour savoir si elle obéit à l'ordre donné.
 - L'unité execute l'ordre et le joueur peut passer à l'unité suivante.
 - Retirer tout les marqueurs d'ordres sauf pour les ordres _Ambush_ et _Down_ vu plus tard
 
 # Les ordres
-`Mettre le tableau des ordres en p.77`
+| Dice | Ordres  | Somaire                                                           | Test d'ordre        |
+|------|---------|-------------------------------------------------------------------|---------------------|
+| 1    | Fire    | Tir a pleine puissance                                            | OUI                 |
+| 2    | Advance | Avance et tir limité                                              | OUI                 |
+| 3    | Run     | Double déplacement sans tir ou assaut                             | OUI                 |
+| 4    | Ambush  | Pas de mouvement ni de tir mais attends une occasion de tir       | OUI                 |
+| 5    | Rally   | Pas de mouvement ni de tir mais retire 1D6+1 _pin markers_        | OUI mais sans malus |
+| 6    | Down    | Pas de tir ni de mouvement. Gagne un bonus de -2 pour être touché | NON                 |
 
 # _Pinned_
 Normalement les unités obéissent aux ordres mais si ils sont sous le feu ils peuvent ne pas obéir. Leur états est indiqués par des _pin markers_ a cotes de leurs unités
@@ -37,5 +38,7 @@ Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite
 - L'ordre _down_ est toujours réussi aucun test n'est requis et l'unité ne perd pas de _pin markers_
 - L'ordre _rally_ n'est pas soumis à modificateurs. Retire 1D6+1 _pin markers_ si réussi
 
-
-`Ajouter le tableau FUBAR en p.86`
+| D6 roll | Effet                                                                                                                                             |
+|---------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| 1-2     | _Tir allié_. L'unité tir sur une autre unité allié à 12ps d'une unité ennemie. Si aucune unité n'est disponible alors elle exécute l'ordre _down_ |
+| 3-6     | _Panic_. L'unité fait un _run_ dans la direction opposé de l'unité ennemie la plus proche. Si pas d'unité ennemie visible elle fait un _down_     |
