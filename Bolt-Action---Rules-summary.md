@@ -19,11 +19,14 @@
 | 1    | Fire    | Tir a pleine puissance                                            | OUI                 |
 | 2    | Advance | Avance et tir limité                                              | OUI                 |
 | 3    | Run     | Double déplacement sans tir ou assaut                             | OUI                 |
-| 4    | Ambush  | Pas de mouvement ni de tir mais attends une occasion de tir       | OUI                 |
+| 4    | Ambush  | Pas de mouvement ni de tir mais attends une occasion de tir  | OUI                 |
 | 5    | Rally   | Pas de mouvement ni de tir mais retire 1D6+1 _pin markers_        | OUI mais sans malus |
 | 6    | Down    | Pas de tir ni de mouvement. Gagne un bonus de -2 pour être touché | NON                 |
 ## Ambush
-L'ordre _Ambush_ est maintenue jusqu'au début du tour suivant. L'unité peut tirer dès qu'un ennemie peut être une cible, dans ce cas il faut lancer un D6 sur un 4+ l'unité peut tirer, sinon elle ne fait rien
+- L'ordre _Ambush_ est maintenue jusqu'au début du tour suivant. L'unité peut tirer dès qu'un ennemie peut être une cible, dans ce cas il faut lancer un D6 sur un 4+ l'unité peut tirer, sinon elle ne fait rien
+- L'unité peut cibler un ennemie à n'importe quel moment de son mouvements tant qu'il peut lui tirer dessus. La cible ne peut pas réagir et après la résolution du tir, la cible finit son mouvement avec les unités restantes. 
+- Si l'unité se fait chargé, elle peut quand même tirer avant la charge
+- Si cette unité est la cible d'un tir elle peut choisir de se	_down_. 
 ## Down
 L'ordre _Down_ est maintenue jusqu'au début de prochain tour. A ce moment, l'unité perd D3 _pin markers_ lorsque l'ordre est retiré
 
@@ -98,6 +101,9 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 | Hard Cover                               | -2  |
 
 ### 5. Roll to damage
-- 
+`Add tables damages`
 ### 6. Target takes casualties
+- Le joueur de l'unité ciblé choisit la figurine à retirer comme pertes 
+- Si le tireur fait un 6 pour blesser, il peut relancer un D6 sur un autre 6 il chosit qu'elle figurine meurt 
 ### 7. Target checks morale
+- Test de moral si subit 50% des pertes.
