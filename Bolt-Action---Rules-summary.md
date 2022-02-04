@@ -123,4 +123,30 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 # Close quarters 
 `Mettre le tableau p.152`
 
-1. Declare target2. Measure move distance3. Target reacts4. Move assaulting models5. Fight first round of close quartersa. Attackers roll to damageb. Defenders take casualtiesc. Defenders roll to damaged. Attackers take casualtiese. Loser surrenders and is destroyed6. Resolve draws – further rounds of close quarters7. Winner regroups 
+### 1. Declare target
+### 2. Measure move distance
+- Distance de charge de 12"
+### 3. Target reacts
+- Si l'unité ciblé n'a pas fait d'action, elle peut choisir de réagir à l'assaut en tirant sur les attaquants. Dans ce cas toutes les armes peuvent tirer même celles qui ne sont pas à portée (elle ont alors simplement un malus de -1) _Les soldats ciblé attendent que les attaquants soient à portée.
+- Si l'unité ciblé est dans une position défensives ou derrière des terrains difficiles, alors la distance de charge est de 6"
+- Si l'attaquant lance la charge à moins de 6", alors les défenseurs ne peuvent riposter sauf si ils sont en _ambush_
+### 4. Move assaulting models
+- Faire comme Warhammer 40K
+### 5. Fight first round of close quarters
+- a. Attackers roll to damage
+  - 1 attaque par men 
+  - Touche automatiquement
+  - Pas de bonus de penetration (sauf si préciser dans les règles spéciales)
+  - _Pin markers_ n'ont aucun effet
+- b. Defenders take casualties
+  - Résolu comme une attaque de tir
+- c. Defenders roll to damage
+- d. Attackers take casualties
+- e. Loser surrenders and is destroyed
+  - L'unité ayant subi le plus de dommage perd le CAC et est retirer comme pertes (si une unité est anhilié alors elle est compter comme perdante)
+### 6. Resolve draws – further rounds of close quarters
+  - Si égalité alors lancer un autre round de combat dans le même tour
+### 7. Winner regroups 
+  - Mouvement de D6" meme au travers des obstacles
+
+# HeadQuarters
