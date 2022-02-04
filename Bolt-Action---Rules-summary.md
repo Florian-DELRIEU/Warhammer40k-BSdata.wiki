@@ -123,3 +123,4 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 # Close quarters 
 `Mettre le tableau p.152`
 
+1. Declare target2. Measure move distance3. Target reacts4. Move assaulting models5. Fight first round of close quartersa. Attackers roll to damageb. Defenders take casualtiesc. Defenders roll to damaged. Attackers take casualtiese. Loser surrenders and is destroyed6. Resolve draws – further rounds of close quarters7. Winner regroups 
