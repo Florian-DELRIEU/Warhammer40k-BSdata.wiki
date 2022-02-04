@@ -107,3 +107,19 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 - Si le tireur fait un 6 pour blesser, il peut relancer un D6 sur un autre 6 il chosit qu'elle figurine meurt 
 ### 7. Target checks morale
 - Test de moral si subit 50% des pertes.
+
+## Les armes
+### Les règles spéciales
+- _Assault_: Pas de pénalité pour toucher quand en mouvement. Les tireurs compte comme étant des _tough figther_ (a voir)
+- _Heavy_ : L'arme tir sur un arc de 45°, ne peut que se réorienter quand elle reçoit l'ordre de _advance_ (avec le maku de -1 pour toucher) mais peut _run_ de 12"
+- _Flamme_ : Pas de malus pour toucher, fait D6 touche (D6+1 pour un véhicule). Inflige D3+1 _pin markers_. Sur un 6 après chaque tir le lance flamme est à court de carburant. Un véhicule lancé flamme reçoit un malus de +1 pour les dégâts
+- _HE_ : Place le gabarit sur une unité lorsque celle ci est touché par un HE. L'unité ciblé peut immédiatement faire _down_ dans ce cas le nombre de blessure subit est divisé par 2 (arrondi au supérieur). Les obus HE ne subissent pas le malus de -1 de penetration due à la longue portée. 
+
+- _Howitzer_ : Peut tirer en direct et indirect, peut tirer même quand une unité allié est sur le chemin. Pour le tir indirect les servant de l'arme doivent voir la cible ou alors avoir un spotter (Voir _spotter_). Piur un tir indirect la dispersion est de 2D6-CT du tireur mais un bonus de +1 est donné chaque tour si l'unité cible le même endroit sur la map déplus les tours suivant l'unité peut continuer de tirer même si ils perdent le contact visuel sur la cible
+- _Multiple Rocket launcher_ : Comme un mortier mais aucune correction de tir n'est possible (2D6 de dispersions sans CT) 
+- _Shaped charge_ : Ne subit jamais le malus de -1 due à la portée 
+- _Weapon Teams_ Si un seul artilleur est restant alors -1 pour hit
+
+# Close quarters 
+`Mettre le tableau p.152`
+
