@@ -5,17 +5,19 @@
 
 # Le tour
 ## Ordres
-- Le joueur doit assigné un ordre à chaque escouades. Un marqueur doit être placé à côté piur connaître quel unité fais quoi
 ### Phase d'ordre
-- Le joueur choisit une unité et placé l'ordre qu'il a choisit pour cette unité à côté. Une unité ne peut avoir qu'un seul ordre par tour parmis les ordres suivant.
-- Si besoin, l'unité doit faire un test pour savoir si elle obéit à l'ordre donné.
-- L'unité execute l'ordre et le joueur peut passer à l'unité suivante.
-- Retirer tout les marqueurs d'ordres sauf pour les ordres _Ambush_ et _Down_ vu plus tard
+1. Tirez un dé d'ordre du sac de dés et remettez-le au joueur concerné. 
+2. Le joueur choisit une de ses unités et lui donne un ordre. Placez le dé d'ordre à côté de l'unité pour montrer qu'elle a reçu un ordre. Une fois qu'une unité a reçu un ordre, elle ne peut plus recevoir d'autre ordre pendant le tour. 
+3. Si nécessaire, le joueur effectue un test d'ordre pour déterminer si l'unité suit l'ordre. 
+4. Le joueur exécute l'action résultante de l'unité. 
+5. Retour au point 1. Une fois que toutes les unités éligibles ont reçu un ordre, la phase des ordres se termine - passez à la phase de fin de tour.
+### Turn End Phase
+- Retirer tout les dès d'ordre sauf ceux pour les ordres _down_ ou _Ambush_
 
 # Les ordres
 ## Tableau d'ordre
-| Dice | Ordres  | Somaire                                                           | Test d'ordre        |
-|------|---------|-------------------------------------------------------------------|---------------------|
+| Dice | Ordres  | Somaire                                                           | Test d'ordre si pinned |
+|------|---------|-------------------------------------------------------------------|------------------------|
 | 1    | Fire    | Tir a pleine puissance                                            | OUI                 |
 | 2    | Advance | Avance et tir limité                                              | OUI                 |
 | 3    | Run     | Double déplacement sans tir ou assaut                             | OUI                 |
@@ -115,13 +117,19 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 - _Flamme_ : Pas de malus pour toucher, fait D6 touche (D6+1 pour un véhicule). Inflige D3+1 _pin markers_. Sur un 6 après chaque tir le lance flamme est à court de carburant. Un véhicule lancé flamme reçoit un malus de +1 pour les dégâts
 - _HE_ : Place le gabarit sur une unité lorsque celle ci est touché par un HE. L'unité ciblé peut immédiatement faire _down_ dans ce cas le nombre de blessure subit est divisé par 2 (arrondi au supérieur). Les obus HE ne subissent pas le malus de -1 de penetration due à la longue portée. 
 
+| Diamètre | Penetration | Pin | Hit vs Target in Buildings |
+|----------|-------------|-----|----------------------------|
+| 1"       | +1          | D2  | D3                         |
+| 2"       | +2          | D3  | D6                         |
+| 3"       | +3          | D3  | 2D6                        |
+| 4"       | +4          | D6  | 3D6                        |
+
 - _Howitzer_ : Peut tirer en direct et indirect, peut tirer même quand une unité allié est sur le chemin. Pour le tir indirect les servant de l'arme doivent voir la cible ou alors avoir un spotter (Voir _spotter_). Piur un tir indirect la dispersion est de 2D6-CT du tireur mais un bonus de +1 est donné chaque tour si l'unité cible le même endroit sur la map déplus les tours suivant l'unité peut continuer de tirer même si ils perdent le contact visuel sur la cible
 - _Multiple Rocket launcher_ : Comme un mortier mais aucune correction de tir n'est possible (2D6 de dispersions sans CT) 
 - _Shaped charge_ : Ne subit jamais le malus de -1 due à la portée 
 - _Weapon Teams_ Si un seul artilleur est restant alors -1 pour hit
 
 # Close quarters 
-`Mettre le tableau p.152`
 
 ### 1. Declare target
 ### 2. Measure move distance
@@ -150,3 +158,11 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
   - Mouvement de D6" meme au travers des obstacles
 
 # HeadQuarters
+- Lorsqu'un officier réussi un ordre, il peut immédiatement donner des ordres supplémentaires aux unités à sa portée avant d'executer ces actions dans n'importe quel sens
+
+| Rank            | Morale Bonus  | Extra Orders  | Range  |
+|-----------------|---------------|---------------|--------|
+| 2nd Lieutenant  | +1            | 1             | 6”     |
+| 1st Lieutenant  | +2            | 2             | 6”     |
+| Captain         | +3            | 3             | 12”    |
+| Major           | +4            | 4             | 12"    |
