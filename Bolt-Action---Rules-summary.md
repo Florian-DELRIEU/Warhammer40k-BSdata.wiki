@@ -166,3 +166,24 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 | 1st Lieutenant  | +2            | 2             | 6”     |
 | Captain         | +3            | 3             | 12”    |
 | Major           | +4            | 4             | 12"    |
+
+# Medic 
+- Toute blessure sur une unité a moins de 6" d'un médecin est ignoré sur un 6+ sauf si c'est une armes Lourdes, une pertes execptionnelle ou au CAC
+
+- Les medecins ne peut tirer avec une armes, et ne compte pas dans le controle des objectifs
+
+# Forward Observers
+## Artillery Observers
+- Peut indiquer une point sur la map pour avoir un barrage d'artillerie hors map (ordre de tir) . Ce tir arrive au début du tour suivant (avant la pioche des dés d'ordres)
+ 
+`Ajouter les tableau d'artillerie`
+
+### _Fumigènes_ : Au début de chaque tour, roll D6
+- Si 1, la fumigène est retirer
+- Si 2, la fumigène se déplace de D6" aléatoirement
+- Sur 3+, la fumigène reste ici
+
+## Air Observers
+- Pareil que artillery mais commande un appui aérien 
+
+`Ajouter tableau appui aérien`
