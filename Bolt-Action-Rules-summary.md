@@ -201,7 +201,7 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 ### Séquence de soutien aérien
 _A voir plus tard_
 
-# Specials unit 
-## Bicycle 
-- Double la distance de _run_ sur route (comme véhicule)
-- Si reçoit un _pin markers_, descend du vélo pour le reste de la partie
+# Artillery
+- bouge de 6" si ordre de _run_ (si plus de 1 crew)
+- peut s'orienter avec ordre _advance_
+- Pour les couverts il faut ignorer le canon faire comme si il était pas là
