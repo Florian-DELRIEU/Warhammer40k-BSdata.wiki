@@ -32,7 +32,7 @@
 ## Down
 L'ordre _Down_ est maintenue jusqu'au début de prochain tour. A ce moment, l'unité perd D3 _pin markers_ lorsque l'ordre est retiré
 
-# _Pinned_
+# _Moral and Pinning_
 Normalement les unités obéissent aux ordres mais si ils sont sous le feu ils peuvent ne pas obéir. Leur états est indiqués par des _pin markers_ a cotes de leurs unités
 ## Pin markers
 Chaque fois qu'une unité est touché par une arme, elle gagne 1 _pin markers_ quelque soit le nombre de touche que cette arme a faite (ou plusieurs selon l'arme) et ceux même si l'unité est la cible d'un _tir allié_
@@ -53,7 +53,7 @@ Si le moral d'une unité tombe à 0, elle fuit et est compté comme détruite
 | 1-2     | _Tir allié_. L'unité tir sur une autre unité allié à 12ps d'une unité ennemie. Si aucune unité n'est disponible alors elle exécute l'ordre _down_ |
 | 3-6     | _Panic_. L'unité fait un _run_ dans la direction opposé de l'unité ennemie la plus proche. Si pas d'unité ennemie visible elle fait un _down_     |
 
-## Morale
+## Moral
 | Quality        | Morale  | Examples                                                                       |
 |----------------|---------|--------------------------------------------------------------------------------|
 | Inexperienced  | 8       | Conscript, poor or little  training, no combat  experience.                    |
@@ -176,7 +176,12 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 ## Artillery Observers
 - Peut indiquer une point sur la map pour avoir un barrage d'artillerie hors map (ordre de tir) . Ce tir arrive au début du tour suivant (avant la pioche des dés d'ordres)
  
-`Ajouter les tableau d'artillerie`
+| ARTILLERY BARRAGE CHART  |                                                                                                                             |
+|--------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| D6 Roll                  | Effect                                                                                                                      |
+| 1                        | Miscalculation - Dévie le curseur de 3D6" et éxécute immédiatement comme un résultat 4-6                                    |
+| 2 / 3                    | Delay - Relancer au début du prochain tour, le joueur peut bouger le token de visée de 12" max                              |
+| 4 / 5 / 6                | Fire for effect - Résolvez D3+1 tir (HE / 4" / pen+4) déviant de 2D6". Toute unité à 6" d'un gabarit subit D3 _pin markers_ |
 
 ### _Fumigènes_ : Au début de chaque tour, roll D6
 - Si 1, la fumigène est retirer
@@ -186,4 +191,17 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 ## Air Observers
 - Pareil que artillery mais commande un appui aérien 
 
-`Ajouter tableau appui aérien`
+| ARTILLERY BARRAGE CHART  |                                                                                           |
+|--------------------------|-------------------------------------------------------------------------------------------|
+| D6 Roll                  | Effect                                                                                    |
+| 1                        | Rookie Pilot - Le joueur ennemie choisit la nouvelle cible du pilot                       |
+| 2 / 3                    | The skies are empty - Relancer au début du prochain tour, le joueur peut changer de cible |
+| 4 / 5 / 6                | Here it comes - Résolvez l'attaque aérienne                                               |
+
+### Séquence de soutien aérien
+_A voir plus tard_
+
+# Specials unit 
+## Bicycle 
+- Double la distance de _run_ sur route (comme véhicule)
+- Si reçoit un _pin markers_, descend du vélo pour le reste de la partie
