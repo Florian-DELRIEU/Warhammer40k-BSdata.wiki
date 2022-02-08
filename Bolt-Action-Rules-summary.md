@@ -202,6 +202,21 @@ Si le sergent d'une escouade est tué, l'escouade à un malus permanent de -1 au
 _A voir plus tard_
 
 # Artillery
+`Voir tir multiple (barrage)`
+## Effets spéciaux
 - bouge de 6" si ordre de _run_ (si plus de 1 crew)
 - peut s'orienter avec ordre _advance_
 - Pour les couverts il faut ignorer le canon faire comme si il était pas là
+- Armes légère ne font des dommages qu'aux crew, les armes lourdes détruisent le canon si le tireur est tué.
+- Si un canon a plus de crew (a cause d'armes légère) il est abandonée et peut être repris (laisser l'_order dice_ a coté du canon vide)
+- Si un canon est chargé, il peut faire un tir de réaction. Le crew se bat au CAC normalement
+
+## Firing Smoke 
+- Comme tir normal mais taille de la smoke varie
+
+| Artillery                     | Smoke |
+|-------------------------------|-------|
+| Light mortar                  | 3"    |
+| Medium mortar/light howitzer  | 4"    |
+| Heavy mortar/medium howitzer  | 5"    |
+| Heavy howitzer                | 6"    |
